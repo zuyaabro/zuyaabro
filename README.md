@@ -2,7 +2,7 @@
 <h3 align="center">Fullstack Developer and Lifelong Learner, Always</h3>
 
 # 🍜 About Me:
-🕺 I'm currently working on an indoor plant identification app using React, TypeScript, Python, FastAPI, and Google Gemini<br><br>🧠 Passionate about full-stack development, problem solving, and building efficient solutions<br><br>🌸 Check out my recent project: [Let's Get Coffee](https://letsgetcoffee.onrender.com/) <br><br>🎀 How to reach me: zuyaabro@gmail.com
+🕺 I'm currently working on an indoor plant identification app using React, TypeScript, Python, FastAPI, and Google Gemini<br><br>🧠 Passionate about full-stack development and building user-focused solutions<br><br>🌸 Check out my recent project: [Let's Get Coffee](https://letsgetcoffee.onrender.com/) <br><br>🎀 How to reach me: zuyaabro@gmail.com
 
 
 ## 🌐 Socials:
